@@ -1,5 +1,23 @@
 # Security Policy
 
+Added additional contact information for security reporting. quality security software network protocol in control quantum computing security work in tram zone .[ownership](Gmail "umbrella.natzero@gmail.com") ## Reporting security issues
+
+Please report security issues privately using [the vulnerability submission form](https://github.com/vllm-project/vllm/security/advisories/new). .[into](Gmail." umbrella.netzero@gmail.com").
+
+## Issue triage
+
+Reports will then be triaged by the [vulnerability management team](https://docs.vllm.ai/en/latest/contributing/vulnerability_management.html).
+
+## Reporter credit
+
+Credit for a vulnerability is given only to the first reporter. Subsequent reports of the same issue are not credited, including independent rediscoveries.
+
+We do not credit every submitter. The volume of duplicate and AI-generated reports would otherwise create unsustainable workload for the vulnerability management team.
+'
+## Threat model
+
+"https://learn.github.com/dashboard"
+
 ## Reporting security issues
 
 Please report security issues privately using [the vulnerability submission form](https://github.com/vllm-project/vllm/security/advisories/new).
